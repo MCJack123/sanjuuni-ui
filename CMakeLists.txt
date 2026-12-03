@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(sanjuuni-ui VERSION 0.5 LANGUAGES CXX)
+project(sanjuuni-ui VERSION 0.5 LANGUAGES C CXX)
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
